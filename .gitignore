@@ -1,0 +1,67 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Flutter/Dart
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+*.g.dart
+*.config.dart
+
+# Platform-specific - we don't commit generated native code
+/android/
+/ios/
+/linux/
+/macos/
+/windows/
+/web/
+
+# Pub artifacts
+pubspec.lock
+
+# Env & secrets
+.env
+.env.*
+.env.local
+.env.*.local
+
+# OS
+Thumbs.db
+.AppleDouble
+.LSOverride
+*.swp
+.DS_Store
+
+# Misc
+*.iml
+triptrek.iml
+.gradle/
+local.properties
